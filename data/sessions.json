@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "divisions": [
     {
       "id": "monday-singles",
@@ -856,7 +856,11 @@
             {
               "home": "Chance Whitlock",
               "away": "Pat Schultz",
-              "venue": "Apex Billiards 7"
+              "venue": "Apex Billiards 7",
+              "score": [
+                20,
+                1
+              ]
             },
             {
               "home": "Marcus Odom",
@@ -981,7 +985,11 @@
             {
               "home": "Teddy Barker jr.",
               "away": "Logan Outland",
-              "venue": "Apex Billiards 6"
+              "venue": "Apex Billiards 6",
+              "score": [
+                14,
+                3
+              ]
             }
           ]
         },
@@ -1119,27 +1127,27 @@
         }
       ],
       "standings": {
-        "round": 12,
+        "round": 13,
         "rows": [
           {
             "place": 1,
+            "name": "Chance Whitlock",
+            "points": 176
+          },
+          {
+            "place": 2,
             "name": "Gerry Herron",
             "points": 171
           },
           {
-            "place": 2,
+            "place": 3,
             "name": "Michael Roark",
             "points": 168
           },
           {
-            "place": 3,
+            "place": 4,
             "name": "Jason Ohlrich",
             "points": 163
-          },
-          {
-            "place": 4,
-            "name": "Chance Whitlock",
-            "points": 156
           },
           {
             "place": 5,
@@ -1179,7 +1187,7 @@
           {
             "place": 12,
             "name": "Logan Outland",
-            "points": 114
+            "points": 117
           },
           {
             "place": 13,
@@ -1189,17 +1197,17 @@
           {
             "place": 14,
             "name": "Pat Schultz",
-            "points": 86
+            "points": 87
           },
           {
             "place": 15,
-            "name": "Chris Lucas",
-            "points": 55
+            "name": "Teddy Barker jr.",
+            "points": 68
           },
           {
             "place": 16,
-            "name": "Teddy Barker jr.",
-            "points": 54
+            "name": "Chris Lucas",
+            "points": 55
           }
         ]
       },
@@ -1209,8 +1217,8 @@
           {
             "name": "Chance Whitlock",
             "gender": "M",
-            "matches": 13,
-            "avg": 12.0
+            "matches": 14,
+            "avg": 12.57
           },
           {
             "name": "Jason Ohlrich",
@@ -1263,8 +1271,8 @@
           {
             "name": "Logan Outland",
             "gender": "M",
-            "matches": 12,
-            "avg": 9.5
+            "matches": 13,
+            "avg": 9.0
           }
         ]
       }
@@ -1785,7 +1793,7 @@
         }
       ],
       "standings": {
-        "round": 4,
+        "round": 5,
         "rows": [
           {
             "place": 1,
