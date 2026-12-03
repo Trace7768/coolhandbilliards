@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "divisions": [
     {
       "id": "monday-singles",
@@ -1539,32 +1539,56 @@
             {
               "home": "The Billiard Bandits",
               "away": "Sharp Shooters",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                54,
+                5
+              ]
             },
             {
               "home": "Off the Rail",
               "away": "On Cue",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                54,
+                5
+              ]
             },
             {
               "home": "Blazing Cue-migos",
               "away": "Beyond Cue",
-              "venue": "American Legion Post 113"
+              "venue": "American Legion Post 113",
+              "score": [
+                28,
+                31
+              ]
             },
             {
               "home": "The Recyclables",
               "away": "Balls in Hand",
-              "venue": "American Legion Post 113"
+              "venue": "American Legion Post 113",
+              "score": [
+                20,
+                31
+              ]
             },
             {
               "home": "Comeback Cueists",
               "away": "Make 'Em Pay",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                44,
+                18
+              ]
             },
             {
               "home": "Booga & Bounce",
               "away": "Up a creek w/o a Paddy",
-              "venue": "Hot Shots"
+              "venue": "Hot Shots",
+              "score": [
+                29,
+                30
+              ]
             }
           ]
         },
@@ -1798,62 +1822,62 @@
           {
             "place": 1,
             "name": "Comeback Cueists",
-            "points": 141
+            "points": 185
           },
           {
             "place": 2,
-            "name": "Blazing Cue-migos",
-            "points": 137
+            "name": "Off the Rail",
+            "points": 170
           },
           {
             "place": 3,
-            "name": "Make 'Em Pay",
-            "points": 133
+            "name": "Blazing Cue-migos",
+            "points": 165
           },
           {
             "place": 4,
-            "name": "Booga & Bounce",
-            "points": 122
+            "name": "Make 'Em Pay",
+            "points": 151
           },
           {
             "place": 5,
             "name": "Beyond Cue",
-            "points": 120
+            "points": 151
           },
           {
             "place": 6,
-            "name": "Balls in Hand",
-            "points": 119
+            "name": "Booga & Bounce",
+            "points": 151
           },
           {
             "place": 7,
-            "name": "Up a creek w/o a Paddy",
-            "points": 119
+            "name": "Balls in Hand",
+            "points": 150
           },
           {
             "place": 8,
-            "name": "Off the Rail",
-            "points": 116
+            "name": "Up a creek w/o a Paddy",
+            "points": 149
           },
           {
             "place": 9,
-            "name": "The Recyclables",
-            "points": 104
+            "name": "The Billiard Bandits",
+            "points": 132
           },
           {
             "place": 10,
-            "name": "On Cue",
-            "points": 100
+            "name": "The Recyclables",
+            "points": 124
           },
           {
             "place": 11,
-            "name": "Sharp Shooters",
-            "points": 87
+            "name": "On Cue",
+            "points": 105
           },
           {
             "place": 12,
-            "name": "The Billiard Bandits",
-            "points": 78
+            "name": "Sharp Shooters",
+            "points": 92
           }
         ]
       },
@@ -1875,32 +1899,26 @@
           {
             "name": "Tim Bryant",
             "gender": "M",
-            "matches": 4,
-            "avg": 15.75
+            "matches": 5,
+            "avg": 17.2
           },
           {
-            "name": "Justin Geary",
+            "name": "Michael Carroll",
             "gender": "M",
             "matches": 3,
             "avg": 14.0
           },
           {
-            "name": "Michael Carroll",
-            "gender": "M",
-            "matches": 2,
-            "avg": 14.0
-          },
-          {
             "name": "Carlos Hill",
             "gender": "M",
-            "matches": 1,
+            "matches": 2,
             "avg": 14.0
           },
           {
-            "name": "Zack Butler",
-            "gender": "M",
-            "matches": 2,
-            "avg": 14.0
+            "name": "Kendra Brackus",
+            "gender": "F",
+            "matches": 4,
+            "avg": 13.75
           },
           {
             "name": "Jacob Simmons",
@@ -1909,22 +1927,22 @@
             "avg": 13.75
           },
           {
-            "name": "Kendra Brackus",
-            "gender": "F",
-            "matches": 3,
-            "avg": 13.67
-          },
-          {
-            "name": "Shawn Lucas",
-            "gender": "F",
-            "matches": 2,
-            "avg": 13.5
-          },
-          {
             "name": "Makayla Lowery",
             "gender": "F",
-            "matches": 4,
-            "avg": 13.25
+            "matches": 5,
+            "avg": 13.4
+          },
+          {
+            "name": "Austin Wheatley",
+            "gender": "M",
+            "matches": 3,
+            "avg": 12.67
+          },
+          {
+            "name": "Eddie Hart",
+            "gender": "M",
+            "matches": 5,
+            "avg": 12.6
           },
           {
             "name": "Stan Mullins",
@@ -1933,34 +1951,22 @@
             "avg": 12.33
           },
           {
-            "name": "Doug Estes",
-            "gender": "M",
-            "matches": 4,
-            "avg": 12.25
-          },
-          {
-            "name": "Eddie Hart",
-            "gender": "M",
-            "matches": 4,
-            "avg": 12.25
-          },
-          {
             "name": "Jason Ohlrich",
             "gender": "M",
-            "matches": 4,
-            "avg": 11.75
+            "matches": 5,
+            "avg": 12.2
           },
           {
-            "name": "Randy Morris",
+            "name": "Rick Meyers",
             "gender": "M",
-            "matches": 3,
-            "avg": 11.67
+            "matches": 2,
+            "avg": 11.5
           },
           {
-            "name": "Evan Oshel",
+            "name": "Landon Goff",
             "gender": "M",
-            "matches": 4,
-            "avg": 11.25
+            "matches": 5,
+            "avg": 11.4
           },
           {
             "name": "Terry McCorkle",
@@ -1975,10 +1981,28 @@
             "avg": 11.0
           },
           {
-            "name": "Landon Goff",
+            "name": "Justin Geary",
             "gender": "M",
             "matches": 4,
             "avg": 10.75
+          },
+          {
+            "name": "Logan Outland",
+            "gender": "M",
+            "matches": 3,
+            "avg": 10.67
+          },
+          {
+            "name": "Randy Morris",
+            "gender": "M",
+            "matches": 4,
+            "avg": 10.5
+          },
+          {
+            "name": "Chance Whitlock",
+            "gender": "M",
+            "matches": 2,
+            "avg": 10.5
           }
         ]
       }
@@ -2096,25 +2120,41 @@
               "home": "Thought It Would Go",
               "away": "Soul Snatchers",
               "venue": "Bluegrass Tavern",
-              "table": "1"
+              "table": "1",
+              "score": [
+                29,
+                33
+              ]
             },
             {
               "home": "3 Old Men",
               "away": "Chalk's Free",
               "venue": "Bluegrass Tavern",
-              "table": "3"
+              "table": "3",
+              "score": [
+                30,
+                32
+              ]
             },
             {
               "home": "Less Talk More Chalk",
               "away": "Old Enough",
               "venue": "Bluegrass Tavern",
-              "table": "4"
+              "table": "4",
+              "score": [
+                36,
+                24
+              ]
             },
             {
               "home": "Bluegrass Bandits",
               "away": "Death by 1000 Scratches",
               "venue": "Bluegrass Tavern",
-              "table": "2"
+              "table": "2",
+              "score": [
+                35,
+                24
+              ]
             }
           ]
         },
@@ -2247,47 +2287,47 @@
         }
       ],
       "standings": {
-        "round": 2,
+        "round": 3,
         "rows": [
           {
             "place": 1,
             "name": "Death by 1000 Scratches",
-            "points": 79
+            "points": 103
           },
           {
             "place": 2,
             "name": "Old Enough",
-            "points": 79
+            "points": 103
           },
           {
             "place": 3,
             "name": "Soul Snatchers",
-            "points": 59
+            "points": 92
           },
           {
             "place": 4,
             "name": "Bluegrass Bandits",
-            "points": 56
+            "points": 91
           },
           {
             "place": 5,
             "name": "Chalk's Free",
-            "points": 55
+            "points": 87
           },
           {
             "place": 6,
             "name": "Thought It Would Go",
-            "points": 51
+            "points": 80
           },
           {
             "place": 7,
             "name": "Less Talk More Chalk",
-            "points": 40
+            "points": 76
           },
           {
             "place": 8,
             "name": "3 Old Men",
-            "points": 31
+            "points": 61
           }
         ]
       },
@@ -2297,26 +2337,20 @@
           {
             "name": "Billy Wimberg",
             "gender": "M",
-            "matches": 1,
-            "avg": 21.0
+            "matches": 2,
+            "avg": 20.5
           },
           {
             "name": "Cole Bray",
             "gender": "M",
-            "matches": 1,
-            "avg": 20.0
-          },
-          {
-            "name": "Mikey Gilpin",
-            "gender": "M",
-            "matches": 1,
-            "avg": 20.0
+            "matches": 2,
+            "avg": 17.0
           },
           {
             "name": "Barry Isham",
             "gender": "M",
-            "matches": 2,
-            "avg": 17.5
+            "matches": 3,
+            "avg": 16.33
           },
           {
             "name": "Cody Lyon",
@@ -2343,13 +2377,19 @@
             "avg": 14.0
           },
           {
-            "name": "Ray Ralston",
+            "name": "Mike Bray",
+            "gender": "M",
+            "matches": 2,
+            "avg": 14.0
+          },
+          {
+            "name": "Ken Crockett",
             "gender": "M",
             "matches": 1,
             "avg": 14.0
           },
           {
-            "name": "Mike Bray",
+            "name": "Bobby Goff",
             "gender": "M",
             "matches": 2,
             "avg": 14.0
