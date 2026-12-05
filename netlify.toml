@@ -4,4 +4,7 @@
   publish = "."
   # Exit 0 = skip this deploy. Skips when the only changes are data files or
   # photos (pages read those from GitHub directly), notes, or tooling.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data/' ':(exclude)media/' ':(exclude)CLAUDE.md' ':(exclude)README.md' ':(exclude)tools/' ':(exclude).github/'"
+  # When Netlify has no earlier build to compare with (its build cache expires),
+  # it sets CACHED_COMMIT_REF to COMMIT_REF, which would make every push look
+  # unchanged and cancel real page changes. In that case, publish.
+  ignore = "test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data/' ':(exclude)media/' ':(exclude)CLAUDE.md' ':(exclude)README.md' ':(exclude)tools/' ':(exclude).github/'"
