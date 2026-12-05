@@ -25,6 +25,17 @@ diff, and ask before committing or pushing.
   touch data, photos, notes, or tooling. Batch site changes into one push where possible.
   If the repo is ever made private, the GitHub read stops working — switch
   `assets/league.js` back to `/data/sessions.json` and revisit credits.
+- The skip rule publishes when Netlify has no build cache (it then sets
+  CACHED_COMMIT_REF = COMMIT_REF, which once made a real page change look
+  unchanged and got it "Canceled" — Dec 2026). If a page change doesn't go
+  live, check Netlify → Deploys for "Canceled".
+- Netlify: site lives in team **CHBLLC**. Sign in with **GitHub** (Trace7768),
+  not the owner's other (Lucas Health) Netlify login.
+- NAPA moved from playpool.io to poolshooters.com (Dec 2026). Use
+  `https://paper.poolshooters.com/...` and `https://poolshooters.com/...`; the
+  old paper.playpool.io links forward to plain http, which phones refuse.
+  NAPA's rankings pages (top_expanded.php etc.) bounce visitors who haven't
+  loaded another NAPA page first, so link to `poolshooters.com/leagues.php`.
 - Because of that bot, GitHub is often ahead of this computer. Run
   `git pull` before starting any work.
 - Pushing from the command line has no GitHub sign-in; the owner pushes with
