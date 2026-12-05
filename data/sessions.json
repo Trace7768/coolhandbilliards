@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "divisions": [
     {
       "id": "monday-singles",
@@ -13,7 +13,7 @@
         "Apex Billiards 6",
         "Apex Billiards 7"
       ],
-      "source": "https://paper.playpool.io/print_schedule_web.php?did=14360",
+      "source": "https://paper.poolshooters.com/print_schedule_web.php?did=14360",
       "weeks": [
         {
           "week": 1,
@@ -1290,7 +1290,7 @@
         "Apex Billiards",
         "Hot Shots"
       ],
-      "source": "https://paper.playpool.io/print_schedule_web.php?did=14566",
+      "source": "https://paper.poolshooters.com/print_schedule_web.php?did=14566",
       "weeks": [
         {
           "week": 1,
@@ -2018,7 +2018,7 @@
       "venues": [
         "Bluegrass Tavern"
       ],
-      "source": "https://paper.playpool.io/print_schedule_web.php?did=14622",
+      "source": "https://paper.poolshooters.com/print_schedule_web.php?did=14622",
       "weeks": [
         {
           "week": 1,

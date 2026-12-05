@@ -7,7 +7,7 @@ Each argument is <division key>=<NAPA division ID>. The key is our permanent
 name for that league night; teams in players/teams.json point at it. Each new
 session, keep the key and change only the number.
 
-Reads https://paper.playpool.io/print_schedule_web.php?did=<ID> for each
+Reads https://paper.poolshooters.com/print_schedule_web.php?did=<ID> for each
 division and rewrites data/sessions.json with all of them, in the order given.
 
     python tools/napa_import.py --refresh
@@ -28,8 +28,11 @@ from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
-SOURCE = "https://paper.playpool.io/print_schedule_web.php?did={}"
-SCRATCH = "https://paper.playpool.io/scratch.php?division={}&mastersDivision=N&mastersRace="
+# NAPA moved from playpool.io to poolshooters.com (Dec 2026). The old paper.playpool.io
+# addresses forward to plain http://, which phones refuse from a link: use the new
+# https address directly. SOURCE is also the "NAPA division page" link on team pages.
+SOURCE = "https://paper.poolshooters.com/print_schedule_web.php?did={}"
+SCRATCH = "https://paper.poolshooters.com/scratch.php?division={}&mastersDivision=N&mastersRace="
 OUT = Path(__file__).resolve().parent.parent / "data" / "sessions.json"
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
