@@ -163,7 +163,7 @@
         inDivision && { label: "Full schedule", url: `/schedules/?team=${encodeURIComponent(nm)}#${div.id}` },
         ...team.links,
         { label: "NAPA division page", url: div.source },
-        { label: "Upcoming events", url: "https://playpool.io/events.php" },
+        { label: "Upcoming events", url: "https://poolshooters.com/events.php" },
       ].filter(Boolean);
       parts.push(el("div", { class: "stack" }, links.map((l) => {
         const external = /^https?:/.test(l.url);
