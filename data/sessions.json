@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "divisions": [
     {
       "id": "monday-singles",
@@ -897,7 +897,11 @@
             {
               "home": "Austin Wheatley",
               "away": "Billy Wimberg",
-              "venue": "Apex Billiards 6"
+              "venue": "Apex Billiards 6",
+              "score": [
+                14,
+                7
+              ]
             },
             {
               "home": "Chris Lucas",
@@ -1018,12 +1022,20 @@
             {
               "home": "Mckay Payton",
               "away": "Ronald Prior",
-              "venue": "Apex Billiards 7"
+              "venue": "Apex Billiards 7",
+              "score": [
+                14,
+                7
+              ]
             },
             {
               "home": "Jason Ohlrich",
               "away": "Billy Wimberg",
-              "venue": "Apex Billiards 6"
+              "venue": "Apex Billiards 6",
+              "score": [
+                3,
+                15
+              ]
             },
             {
               "home": "Joe Lowery",
@@ -1051,7 +1063,11 @@
             {
               "home": "Logan Outland",
               "away": "Pat Schultz",
-              "venue": "Apex Billiards 6"
+              "venue": "Apex Billiards 6",
+              "score": [
+                20,
+                1
+              ]
             }
           ]
         },
@@ -1127,7 +1143,7 @@
         }
       ],
       "standings": {
-        "round": 13,
+        "round": 14,
         "rows": [
           {
             "place": 1,
@@ -1147,57 +1163,57 @@
           {
             "place": 4,
             "name": "Jason Ohlrich",
-            "points": 163
+            "points": 166
           },
           {
             "place": 5,
             "name": "Mckay Payton",
-            "points": 146
+            "points": 160
           },
           {
             "place": 6,
             "name": "Ronald Prior",
-            "points": 141
+            "points": 148
           },
           {
             "place": 7,
+            "name": "Billy Wimberg",
+            "points": 146
+          },
+          {
+            "place": 8,
             "name": "Joe Lowery",
             "points": 139
           },
           {
-            "place": 8,
+            "place": 9,
+            "name": "Logan Outland",
+            "points": 137
+          },
+          {
+            "place": 10,
             "name": "Marcus Odom",
             "points": 129
           },
           {
-            "place": 9,
+            "place": 11,
             "name": "Brian Satterfield",
             "points": 125
           },
           {
-            "place": 10,
-            "name": "Billy Wimberg",
-            "points": 124
-          },
-          {
-            "place": 11,
+            "place": 12,
             "name": "Ray Stovall",
             "points": 120
           },
           {
-            "place": 12,
-            "name": "Logan Outland",
-            "points": 117
-          },
-          {
             "place": 13,
             "name": "Austin Wheatley",
-            "points": 103
+            "points": 117
           },
           {
             "place": 14,
             "name": "Pat Schultz",
-            "points": 87
+            "points": 88
           },
           {
             "place": 15,
@@ -1221,10 +1237,10 @@
             "avg": 12.57
           },
           {
-            "name": "Jason Ohlrich",
+            "name": "Mckay Payton",
             "gender": "M",
             "matches": 14,
-            "avg": 11.64
+            "avg": 11.43
           },
           {
             "name": "Gerry Herron",
@@ -1234,12 +1250,6 @@
           },
           {
             "name": "Billy Wimberg",
-            "gender": "M",
-            "matches": 11,
-            "avg": 11.27
-          },
-          {
-            "name": "Mckay Payton",
             "gender": "M",
             "matches": 13,
             "avg": 11.23
@@ -1251,10 +1261,16 @@
             "avg": 11.2
           },
           {
+            "name": "Jason Ohlrich",
+            "gender": "M",
+            "matches": 15,
+            "avg": 11.07
+          },
+          {
             "name": "Ronald Prior",
             "gender": "M",
-            "matches": 13,
-            "avg": 10.85
+            "matches": 14,
+            "avg": 10.57
           },
           {
             "name": "Joe Lowery",
@@ -1271,8 +1287,8 @@
           {
             "name": "Logan Outland",
             "gender": "M",
-            "matches": 13,
-            "avg": 9.0
+            "matches": 14,
+            "avg": 9.79
           }
         ]
       }
@@ -1599,32 +1615,56 @@
             {
               "home": "Sharp Shooters",
               "away": "On Cue",
-              "venue": "American Legion Post 113"
+              "venue": "American Legion Post 113",
+              "score": [
+                20,
+                32
+              ]
             },
             {
               "home": "Beyond Cue",
               "away": "Off the Rail",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                29,
+                27
+              ]
             },
             {
               "home": "Balls in Hand",
               "away": "Blazing Cue-migos",
-              "venue": "Hot Shots"
+              "venue": "Hot Shots",
+              "score": [
+                32,
+                28
+              ]
             },
             {
               "home": "The Billiard Bandits",
               "away": "Comeback Cueists",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                3,
+                61
+              ]
             },
             {
               "home": "Make 'Em Pay",
               "away": "Booga & Bounce",
-              "venue": "Apex Billiards"
+              "venue": "Apex Billiards",
+              "score": [
+                24,
+                31
+              ]
             },
             {
               "home": "Up a creek w/o a Paddy",
               "away": "The Recyclables",
-              "venue": "American Legion Post 113"
+              "venue": "American Legion Post 113",
+              "score": [
+                35,
+                24
+              ]
             }
           ]
         },
@@ -1817,67 +1857,67 @@
         }
       ],
       "standings": {
-        "round": 5,
+        "round": 6,
         "rows": [
           {
             "place": 1,
             "name": "Comeback Cueists",
-            "points": 185
+            "points": 246
           },
           {
             "place": 2,
             "name": "Off the Rail",
-            "points": 170
+            "points": 197
           },
           {
             "place": 3,
             "name": "Blazing Cue-migos",
-            "points": 165
+            "points": 193
           },
           {
             "place": 4,
-            "name": "Make 'Em Pay",
-            "points": 151
+            "name": "Up a creek w/o a Paddy",
+            "points": 184
           },
           {
             "place": 5,
-            "name": "Beyond Cue",
-            "points": 151
+            "name": "Balls in Hand",
+            "points": 182
           },
           {
             "place": 6,
             "name": "Booga & Bounce",
-            "points": 151
+            "points": 182
           },
           {
             "place": 7,
-            "name": "Balls in Hand",
-            "points": 150
+            "name": "Beyond Cue",
+            "points": 180
           },
           {
             "place": 8,
-            "name": "Up a creek w/o a Paddy",
-            "points": 149
+            "name": "Make 'Em Pay",
+            "points": 175
           },
           {
             "place": 9,
-            "name": "The Billiard Bandits",
-            "points": 132
+            "name": "The Recyclables",
+            "points": 148
           },
           {
             "place": 10,
-            "name": "The Recyclables",
-            "points": 124
+            "name": "On Cue",
+            "points": 137
           },
           {
             "place": 11,
-            "name": "On Cue",
-            "points": 105
+            "name": "The Billiard Bandits",
+            "points": 135
           },
           {
             "place": 12,
             "name": "Sharp Shooters",
-            "points": 92
+            "points": 112
           }
         ]
       },
@@ -1887,26 +1927,26 @@
           {
             "name": "Tony Hoppenrath",
             "gender": "M",
-            "matches": 3,
-            "avg": 20.0
-          },
-          {
-            "name": "Tim Simmons",
-            "gender": "M",
-            "matches": 1,
-            "avg": 20.0
+            "matches": 4,
+            "avg": 18.5
           },
           {
             "name": "Tim Bryant",
             "gender": "M",
-            "matches": 5,
-            "avg": 17.2
+            "matches": 6,
+            "avg": 17.83
           },
           {
             "name": "Michael Carroll",
             "gender": "M",
-            "matches": 3,
-            "avg": 14.0
+            "matches": 4,
+            "avg": 15.5
+          },
+          {
+            "name": "Austin Wheatley",
+            "gender": "M",
+            "matches": 4,
+            "avg": 14.75
           },
           {
             "name": "Carlos Hill",
@@ -1917,14 +1957,20 @@
           {
             "name": "Kendra Brackus",
             "gender": "F",
-            "matches": 4,
-            "avg": 13.75
+            "matches": 5,
+            "avg": 13.8
           },
           {
             "name": "Jacob Simmons",
             "gender": "M",
-            "matches": 4,
-            "avg": 13.75
+            "matches": 5,
+            "avg": 13.8
+          },
+          {
+            "name": "Tim Simmons",
+            "gender": "M",
+            "matches": 2,
+            "avg": 13.5
           },
           {
             "name": "Makayla Lowery",
@@ -1933,16 +1979,16 @@
             "avg": 13.4
           },
           {
-            "name": "Austin Wheatley",
-            "gender": "M",
-            "matches": 3,
-            "avg": 12.67
-          },
-          {
             "name": "Eddie Hart",
             "gender": "M",
+            "matches": 6,
+            "avg": 12.83
+          },
+          {
+            "name": "Roy Christofferson",
+            "gender": "M",
             "matches": 5,
-            "avg": 12.6
+            "avg": 12.8
           },
           {
             "name": "Stan Mullins",
@@ -1951,58 +1997,52 @@
             "avg": 12.33
           },
           {
-            "name": "Jason Ohlrich",
+            "name": "Lee Hack",
             "gender": "M",
-            "matches": 5,
-            "avg": 12.2
-          },
-          {
-            "name": "Rick Meyers",
-            "gender": "M",
-            "matches": 2,
-            "avg": 11.5
+            "matches": 3,
+            "avg": 12.33
           },
           {
             "name": "Landon Goff",
             "gender": "M",
-            "matches": 5,
-            "avg": 11.4
+            "matches": 6,
+            "avg": 12.0
           },
           {
-            "name": "Terry McCorkle",
+            "name": "Doug Estes",
             "gender": "M",
-            "matches": 4,
-            "avg": 11.25
-          },
-          {
-            "name": "Roy Christofferson",
-            "gender": "M",
-            "matches": 4,
+            "matches": 6,
             "avg": 11.0
           },
           {
-            "name": "Justin Geary",
-            "gender": "M",
-            "matches": 4,
-            "avg": 10.75
-          },
-          {
-            "name": "Logan Outland",
+            "name": "Steve Jaggers",
             "gender": "M",
             "matches": 3,
             "avg": 10.67
-          },
-          {
-            "name": "Randy Morris",
-            "gender": "M",
-            "matches": 4,
-            "avg": 10.5
           },
           {
             "name": "Chance Whitlock",
             "gender": "M",
             "matches": 2,
             "avg": 10.5
+          },
+          {
+            "name": "Brian Satterfield",
+            "gender": "M",
+            "matches": 3,
+            "avg": 10.33
+          },
+          {
+            "name": "Jason Ohlrich",
+            "gender": "M",
+            "matches": 6,
+            "avg": 10.33
+          },
+          {
+            "name": "Evan Oshel",
+            "gender": "M",
+            "matches": 6,
+            "avg": 10.33
           }
         ]
       }
@@ -2287,7 +2327,7 @@
         }
       ],
       "standings": {
-        "round": 3,
+        "round": 4,
         "rows": [
           {
             "place": 1,
