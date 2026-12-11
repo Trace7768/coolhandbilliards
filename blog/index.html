@@ -27,7 +27,35 @@
 <script src="/assets/league.js"></script>
 <script>
 (async () => {
-  const { el, fmtLong, photo, paragraphs } = CHB;
+  const { el, fmtLong, photo } = CHB;
+
+  // Post text with blank lines between paragraphs -> <p> elements, with
+  // http(s) web addresses turned into links that open in a new tab.
+  // Everything is added as text nodes or elements (never innerHTML), so
+  // characters like < > & always show as plain text.
+  const URL_RE = /https?:\/\/[^\s<>"']+/g;
+  const linkify = (text) => {
+    const parts = [];
+    let last = 0;
+    for (const m of text.matchAll(URL_RE)) {
+      let url = m[0];
+      // Leave sentence punctuation, and a closing ")" that isn't part of the address, outside the link.
+      for (;;) {
+        const before = url;
+        url = url.replace(/[.,;:!?]+$/, "");
+        const open = (url.match(/\(/g) || []).length, close = (url.match(/\)/g) || []).length;
+        if (url.endsWith(")") && close > open) url = url.slice(0, -1);
+        if (url === before) break;
+      }
+      if (!/^https?:\/\/.+$/.test(url)) continue;
+      if (m.index > last) parts.push(text.slice(last, m.index));
+      parts.push(el("a", { href: url, target: "_blank", rel: "noopener" }, url));
+      last = m.index + url.length;
+    }
+    if (last < text.length) parts.push(text.slice(last));
+    return parts;
+  };
+  const paragraphs = (text) => text.split(/\n\s*\n/).map((t) => el("p", {}, linkify(t.trim())));
   const root = document.getElementById("posts");
 
   let posts;
