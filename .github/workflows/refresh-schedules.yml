@@ -5,11 +5,12 @@ name: Refresh schedules
 
 on:
   schedule:
-    # ~7:47 AM Kentucky time on Tue, Wed, Thu. GitHub schedules run in UTC, so
-    # both 11:47 (summer, EDT) and 12:47 (winter, EST) are listed; the extra
-    # run finds no changes and does nothing. An odd minute avoids GitHub's
-    # top-of-the-hour delays.
-    - cron: "47 11,12 * * 2,3,4"
+    # ~Noon Kentucky time on Tue, Wed, Thu, when NAPA's scratch sheet is
+    # usually complete (team points post ~6 AM, player stats later). GitHub
+    # schedules run in UTC, so 17:07 and 18:07 are listed: noon and 1 PM in
+    # winter (EST), 1 PM and 2 PM in summer (EDT). A run that finds no
+    # changes does nothing. An odd minute avoids GitHub's top-of-the-hour delays.
+    - cron: "7 17,18 * * 2,3,4"
   workflow_dispatch: # adds a "Run workflow" button on GitHub for a manual refresh
 
 permissions:

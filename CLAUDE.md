@@ -15,7 +15,7 @@ diff, and ask before committing or pushing.
 - Keep unrelated changes in separate commits.
 - **One approved exception:** the GitHub workflow
   `.github/workflows/refresh-schedules.yml` runs `napa_import.py --refresh`
-  Tue/Wed/Thu at 8 AM Kentucky time and commits/pushes `data/sessions.json`
+  Tue/Wed/Thu at noon Kentucky time (backup run 1 PM) and commits/pushes `data/sessions.json`
   on its own when scores or schedules change. It touches nothing else.
 - **Netlify credits:** the free plan has 300 credits/month and each production
   deploy costs 15. At 0 the whole site goes offline until the next cycle.
