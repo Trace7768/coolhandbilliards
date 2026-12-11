@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "divisions": [
     {
       "id": "monday-singles",
@@ -2206,25 +2206,41 @@
               "home": "Death by 1000 Scratches",
               "away": "Old Enough",
               "venue": "Bluegrass Tavern",
-              "table": "1"
+              "table": "1",
+              "score": [
+                48,
+                15
+              ]
             },
             {
               "home": "Chalk's Free",
               "away": "Less Talk More Chalk",
               "venue": "Bluegrass Tavern",
-              "table": "4"
+              "table": "4",
+              "score": [
+                37,
+                24
+              ]
             },
             {
               "home": "Bluegrass Bandits",
               "away": "Thought It Would Go",
               "venue": "Bluegrass Tavern",
-              "table": "3"
+              "table": "3",
+              "score": [
+                24,
+                32
+              ]
             },
             {
               "home": "Soul Snatchers",
               "away": "3 Old Men",
               "venue": "Bluegrass Tavern",
-              "table": "2"
+              "table": "2",
+              "score": [
+                26,
+                31
+              ]
             }
           ]
         },
@@ -2332,42 +2348,42 @@
           {
             "place": 1,
             "name": "Death by 1000 Scratches",
-            "points": 103
+            "points": 151
           },
           {
             "place": 2,
-            "name": "Old Enough",
-            "points": 103
+            "name": "Chalk's Free",
+            "points": 124
           },
           {
             "place": 3,
             "name": "Soul Snatchers",
-            "points": 92
+            "points": 118
           },
           {
             "place": 4,
-            "name": "Bluegrass Bandits",
-            "points": 91
+            "name": "Old Enough",
+            "points": 118
           },
           {
             "place": 5,
-            "name": "Chalk's Free",
-            "points": 87
+            "name": "Bluegrass Bandits",
+            "points": 115
           },
           {
             "place": 6,
             "name": "Thought It Would Go",
-            "points": 80
+            "points": 112
           },
           {
             "place": 7,
             "name": "Less Talk More Chalk",
-            "points": 76
+            "points": 100
           },
           {
             "place": 8,
             "name": "3 Old Men",
-            "points": 61
+            "points": 92
           }
         ]
       },
@@ -2381,33 +2397,21 @@
             "avg": 20.5
           },
           {
-            "name": "Cole Bray",
+            "name": "Eric Anderson",
             "gender": "M",
             "matches": 2,
             "avg": 17.0
           },
           {
-            "name": "Barry Isham",
-            "gender": "M",
-            "matches": 3,
-            "avg": 16.33
-          },
-          {
-            "name": "Cody Lyon",
-            "gender": "M",
-            "matches": 2,
-            "avg": 14.5
-          },
-          {
             "name": "Brian Lucas",
             "gender": "M",
-            "matches": 1,
+            "matches": 2,
             "avg": 14.0
           },
           {
-            "name": "Eric Anderson",
+            "name": "Barry Isham",
             "gender": "M",
-            "matches": 1,
+            "matches": 4,
             "avg": 14.0
           },
           {
@@ -2417,22 +2421,34 @@
             "avg": 14.0
           },
           {
-            "name": "Mike Bray",
-            "gender": "M",
-            "matches": 2,
-            "avg": 14.0
-          },
-          {
             "name": "Ken Crockett",
             "gender": "M",
             "matches": 1,
             "avg": 14.0
           },
           {
-            "name": "Bobby Goff",
+            "name": "Mikey Gilpin",
             "gender": "M",
-            "matches": 2,
+            "matches": 3,
             "avg": 14.0
+          },
+          {
+            "name": "Cole Bray",
+            "gender": "M",
+            "matches": 3,
+            "avg": 13.67
+          },
+          {
+            "name": "Brian Satterfield",
+            "gender": "M",
+            "matches": 3,
+            "avg": 12.33
+          },
+          {
+            "name": "Cody Lyon",
+            "gender": "M",
+            "matches": 3,
+            "avg": 12.33
           }
         ]
       }
