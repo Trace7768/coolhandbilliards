@@ -4,13 +4,16 @@
 name: Refresh schedules
 
 on:
-  schedule:
+  # Paused Dec 17, 2026: NAPA HQ is blocking automated pulls from
+  # paper.poolshooters.com while they move to CloudFlare/FingerPrint over the
+  # holidays. Uncomment schedule below once access returns.
+  # schedule:
     # ~Noon Kentucky time on Tue, Wed, Thu, when NAPA's scratch sheet is
     # usually complete (team points post ~6 AM, player stats later). GitHub
     # schedules run in UTC, so 17:07 and 18:07 are listed: noon and 1 PM in
     # winter (EST), 1 PM and 2 PM in summer (EDT). A run that finds no
     # changes does nothing. An odd minute avoids GitHub's top-of-the-hour delays.
-    - cron: "7 17,18 * * 2,3,4"
+    # - cron: "7 17,18 * * 2,3,4"
   workflow_dispatch: # adds a "Run workflow" button on GitHub for a manual refresh
 
 permissions:

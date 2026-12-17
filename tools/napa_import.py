@@ -94,7 +94,7 @@ def fetch(url, tries=3, fatal=True):
     for attempt in range(1, tries + 1):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", errors="replace")
+                page = r.read().decode("utf-8", errors="replace")
         except Exception as e:
             if attempt == tries:
                 if not fatal:
@@ -103,6 +103,15 @@ def fetch(url, tries=3, fatal=True):
                 sys.exit(f"{url}: failed after {tries} tries ({e})")
             print(f"{url}: {e}; retrying in {20 * attempt}s")
             time.sleep(20 * attempt)
+            continue
+        # Since Dec 2026 NAPA sometimes answers automated reads with a
+        # "VERIFY THAT YOU ARE HUMAN" page instead of the schedule. Retrying
+        # doesn't help, so stop now (nothing is changed) with a clear message.
+        if "VERIFY THAT YOU ARE HUMAN" in page.upper():
+            sys.exit(f"{url}: NAPA showed its 'verify that you are human' page "
+                     "instead of the schedule. Nothing updated. NAPA needs to allow "
+                     "automated reads for this to work again.")
+        return page
 
 
 class UnreadablePage(Exception):
